@@ -1,0 +1,24 @@
+{
+  "upstream": "603206852b92bdc9c7214ce55c9b5b28efe434b5",
+  "policy_sha256": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d",
+  "patch_sha256": "3ea497b62205275a9d2de1ac687c331b44d478b15112c5ddbde974959d7d709b",
+  "gait_sha256": "d97d209108af1a4a516ae3609b66963c43c6be0ca7b4685794dc0ff8b040c7ed",
+  "runner_sha256": "808149c80ea68018785b255378cf6606bd0f773c76c7bb8ad0b303fb7b143ad8",
+  "cmake_sha256": "6d7d699a78782b603b3f308015f7181b85e0648473811fbcce6e5034ac87bc5b",
+  "objects": {
+    "arm": {
+      "target": "aarch64-linux-gnu.2.31",
+      "elf_machine": 183,
+      "object_bytes": 3747896,
+      "linked": false,
+      "executed": false
+    },
+    "x86": {
+      "target": "x86_64-linux-gnu.2.31",
+      "elf_machine": 62,
+      "object_bytes": 3592288,
+      "linked": false,
+      "executed": false
+    }
+  }
+}

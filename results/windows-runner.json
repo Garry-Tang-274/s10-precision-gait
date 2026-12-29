@@ -1,0 +1,319 @@
+{
+  "inputs": {
+    "stock_runner.hpp": "c03f34cb5ddfc7fe5031c5463682835b2866a22ec1fb4222aeac24450e3ddc20",
+    "candidate_runner.hpp": "808149c80ea68018785b255378cf6606bd0f773c76c7bb8ad0b303fb7b143ad8",
+    "s10_precision_gait.hpp": "d97d209108af1a4a516ae3609b66963c43c6be0ca7b4685794dc0ff8b040c7ed",
+    "common_types.h": "97a457bdb072d2786cce9f1f10fe2613187621f425f9b533397ddfa294b645f9",
+    "custom_types.h": "53e3e909d890b782e1db1d93978068ffc765b99016ec86f3e573f8980365eb34",
+    "basic_function.hpp": "aac923e4fe02cb04dda09943bbe48e8ec34b34ec5ffafaaa13bf8051c923d98c",
+    "policy_runner_base.hpp": "38515c8f2165caae9ee5d470ed3b7adf6a4ff3f2db53b49788366efb16f3c7d6",
+    "runner_check.cpp": "3edcfb91b72d86a90cf8d967abaa5967ac55f807fba642503f03abfeb468dc32",
+    "build_check.py": "ddcc02087bac21b68db6f4112ca55dda8b4064d48b7ebb17f184b50f2faa9cc4",
+    "onnxruntime_c_api.h": "ed5c8a336708866d21e0c3f5374229e6753088046fcbf69f81394fcbfd730609",
+    "onnxruntime_cxx_api.h": "7606924bbc40810a72fca54d8aff75c9564908301241eb835bc1814a3aee4ad8",
+    "onnxruntime.dll": "87da0279ab54add397fd518f7022efe8b9a89fd968669d0adff9f9f242344b6c",
+    "policy.onnx": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d"
+  },
+  "library": "6b061762ff885d34eb6fccce61e2eaaac5a600d858a6aa7e23cf55ac563f83c0",
+  "ort_dll_version": "1.24.4",
+  "ort_c_api": 22,
+  "platform": "Windows AMD64",
+  "python": "3.12.10",
+  "check_sha256": "a0fcde456da7ea4546ca4930931503e48a853cdb20dff5607076faf50ce4af23",
+  "versions": {
+    "ziglang": "0.13.0",
+    "onnxruntime": "1.24.4",
+    "numpy": "2.3.5",
+    "mujoco": "3.4.0"
+  },
+  "bench_sha256": "249a33aeaefd24bcb36ceb4c368cefe262456cf558500614ce28d7b0afb88c6a",
+  "robot_xml_sha256": "78579a9a4538969fb4fdfeb7ef8e81025a770172abd256f36f87f92dbd504d70",
+  "entry_gait_sha256": "d97d209108af1a4a516ae3609b66963c43c6be0ca7b4685794dc0ff8b040c7ed",
+  "entry_gait_matches_patched": true,
+  "spot_checks": {
+    "x": {
+      "frames": 181,
+      "changed_frames": 31,
+      "user_command": [
+        0.03333333507180214,
+        0.0,
+        0.0
+      ],
+      "command_si": [
+        0.05,
+        0.0,
+        0.0
+      ],
+      "max_abs_diff_stock_vs_python_kp_kd_q_dq": [
+        5.696614579164816e-06,
+        4.7683715642676816e-08,
+        1.0281801221534437e-07,
+        1.5998880068535115e-06
+      ]
+    },
+    "y": {
+      "frames": 181,
+      "changed_frames": 31,
+      "user_command": [
+        0.0,
+        0.10000000149011612,
+        0.0
+      ],
+      "command_si": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "max_abs_diff_stock_vs_python_kp_kd_q_dq": [
+        5.696614579164816e-06,
+        4.7683715642676816e-08,
+        1.281499862892943e-07,
+        1.475214958190918e-06
+      ]
+    },
+    "yaw": {
+      "frames": 181,
+      "changed_frames": 31,
+      "user_command": [
+        0.0,
+        0.0,
+        0.0833333358168602
+      ],
+      "command_si": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "max_abs_diff_stock_vs_python_kp_kd_q_dq": [
+        5.696614579164816e-06,
+        4.7683715642676816e-08,
+        9.184082350177647e-08,
+        1.6406178474648314e-06
+      ]
+    },
+    "forward_high": {
+      "frames": 181,
+      "changed_frames": 0,
+      "user_command": [
+        0.36666667461395264,
+        0.0,
+        0.0
+      ],
+      "command_si": [
+        0.55,
+        0.0,
+        0.0
+      ],
+      "max_abs_diff_stock_vs_python_kp_kd_q_dq": [
+        5.696614579164816e-06,
+        4.7683715642676816e-08,
+        1.5616416937369593e-07,
+        3.814697265625e-06
+      ]
+    },
+    "idle": {
+      "frames": 181,
+      "changed_frames": 0,
+      "user_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "command_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_abs_diff_stock_vs_python_kp_kd_q_dq": [
+        5.696614579164816e-06,
+        4.7683715642676816e-08,
+        1.63316726697893e-07,
+        2.013053745031357e-06
+      ]
+    }
+  },
+  "simulation": {
+    "mode": "Offline C++ runners, original flat S10.xml, ideal synchronous timing, no ROS or hardware",
+    "policy_hz": 50,
+    "physics_hz": 1000,
+    "warmup_s": 4,
+    "command_s": 8,
+    "settle_s": 2,
+    "steady_interval_s": [
+      6,
+      12
+    ],
+    "linear_unit": "m/s",
+    "angular_unit": "rad/s",
+    "effort": "sum of per-joint mean squared actuator torque, not temperature",
+    "heading_faults": "yaw angle fixed at 0 or +0.01 rad/s additive drift; measured gyro unchanged"
+  },
+  "closed_loop": {
+    "x": {
+      "stock": {
+        "mean_x": 0.01251409481787476,
+        "mean_y": 7.684669287143335e-05,
+        "mean_yaw": -0.006444869186921849,
+        "x_m": 0.10772527054647754,
+        "y_m": -0.0017576733556177353,
+        "turn_rad": -0.053487767872443526,
+        "yaw_error_deg": -3.0646233546664527,
+        "max_abs_roll_pitch_deg": [
+          0.16694080448048138,
+          0.11371987167757615
+        ],
+        "min_height_m": 0.4226600029362115,
+        "torque2": 210.06931564619939,
+        "peak_torque": 8.764493392390337
+      },
+      "candidate": {
+        "mean_x": 0.050049537878067075,
+        "mean_y": 5.165335279643339e-05,
+        "mean_yaw": -5.8038756621540725e-05,
+        "x_m": 0.3979179343685019,
+        "y_m": -0.0005044178302823335,
+        "turn_rad": -0.00794169404158398,
+        "yaw_error_deg": -0.4550255507669554,
+        "max_abs_roll_pitch_deg": [
+          0.20658000710391541,
+          0.2389152130231572
+        ],
+        "min_height_m": 0.4217585188694899,
+        "torque2": 118.82964266356993,
+        "peak_torque": 8.69962987303111
+      }
+    },
+    "y": {
+      "stock": {
+        "mean_x": -0.006812003110001571,
+        "mean_y": 6.35189554731859e-05,
+        "mean_yaw": -0.00515049105106286,
+        "x_m": -0.049836741490820305,
+        "y_m": 0.0028639563561436454,
+        "turn_rad": -0.04340034072774948,
+        "yaw_error_deg": -2.486656353129781,
+        "max_abs_roll_pitch_deg": [
+          0.1058665395774278,
+          0.1958438069732458
+        ],
+        "min_height_m": 0.42265807854047605,
+        "torque2": 204.58339217108514,
+        "peak_torque": 9.1556347216885
+      },
+      "candidate": {
+        "mean_x": 2.959299910097617e-05,
+        "mean_y": 0.049803752639094555,
+        "mean_yaw": -0.0002912920341716514,
+        "x_m": 0.007921310721683278,
+        "y_m": 0.39144514875418723,
+        "turn_rad": 0.0009424999817700062,
+        "yaw_error_deg": 0.054001271146578385,
+        "max_abs_roll_pitch_deg": [
+          1.7837070661546328,
+          0.7619501042605431
+        ],
+        "min_height_m": 0.4203949235701801,
+        "torque2": 130.76706725070812,
+        "peak_torque": 13.00019945076767
+      },
+      "candidate_heading_frozen": {
+        "mean_x": 2.848941872338096e-05,
+        "mean_y": 0.049803684751471344,
+        "mean_yaw": -0.00031509203119660297,
+        "x_m": 0.007259543224280818,
+        "y_m": 0.3907282484751545,
+        "turn_rad": 0.0011702062738219495,
+        "yaw_error_deg": 0.06704788064972805,
+        "max_abs_roll_pitch_deg": [
+          1.7532017143909815,
+          0.7499212891528252
+        ],
+        "min_height_m": 0.4204024813795013,
+        "torque2": 130.7482669018722,
+        "peak_torque": 13.07266432697853
+      },
+      "candidate_heading_drift": {
+        "mean_x": 1.4051352586007718e-05,
+        "mean_y": 0.04983464313287759,
+        "mean_yaw": -0.010399084842361832,
+        "x_m": 0.020500738541504318,
+        "y_m": 0.39021470426148414,
+        "turn_rad": -0.07378170635452556,
+        "yaw_error_deg": -4.227380379387881,
+        "max_abs_roll_pitch_deg": [
+          1.7339851126183319,
+          0.7370282292649888
+        ],
+        "min_height_m": 0.42039159881543586,
+        "torque2": 130.7467727490929,
+        "peak_torque": 13.121773768924955
+      }
+    },
+    "yaw": {
+      "stock": {
+        "mean_x": -0.01259886403871078,
+        "mean_y": 6.643692508205658e-05,
+        "mean_yaw": -0.005708381596249299,
+        "x_m": -0.09418743775942054,
+        "y_m": 0.003458837944593174,
+        "turn_rad": -0.038895781453722196,
+        "yaw_error_deg": -25.146875923394433,
+        "max_abs_roll_pitch_deg": [
+          0.34311470884690637,
+          0.13550889960823234
+        ],
+        "min_height_m": 0.4226600029362115,
+        "torque2": 217.44802406933061,
+        "peak_torque": 9.06452534702661
+      },
+      "candidate": {
+        "mean_x": 0.0001349209809589075,
+        "mean_y": 0.0004904759413223837,
+        "mean_yaw": 0.049685640671706464,
+        "x_m": 0.002897718452972461,
+        "y_m": 0.015146157258860815,
+        "turn_rad": 0.39909386129792485,
+        "yaw_error_deg": -0.05191792328236991,
+        "max_abs_roll_pitch_deg": [
+          0.8722225845055925,
+          0.5865363333026674
+        ],
+        "min_height_m": 0.42027280639534775,
+        "torque2": 125.99171968735733,
+        "peak_torque": 12.150785664953418
+      },
+      "candidate_heading_frozen": {
+        "mean_x": 0.00012479242649401538,
+        "mean_y": 0.0005431915874065753,
+        "mean_yaw": 0.04964408282140607,
+        "x_m": 0.0039968604769536975,
+        "y_m": 0.015644128824103074,
+        "turn_rad": 0.39866286900631953,
+        "yaw_error_deg": -0.07661196259402608,
+        "max_abs_roll_pitch_deg": [
+          0.9075276365526156,
+          0.6006888586158071
+        ],
+        "min_height_m": 0.4202701718240666,
+        "torque2": 125.98735315189198,
+        "peak_torque": 12.152963554152265
+      },
+      "candidate_heading_drift": {
+        "mean_x": 0.0001361361455085844,
+        "mean_y": 0.0005690084928595316,
+        "mean_yaw": 0.03961273644005722,
+        "x_m": 0.0026019062602920776,
+        "y_m": 0.015716627218239555,
+        "turn_rad": 0.32367968687542453,
+        "yaw_error_deg": -4.372831833155081,
+        "max_abs_roll_pitch_deg": [
+          0.8655778373633211,
+          0.5824301535582254
+        ],
+        "min_height_m": 0.42026070008220734,
+        "torque2": 125.91781628507694,
+        "peak_torque": 12.13219933447257
+      }
+    }
+  }
+}

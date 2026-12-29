@@ -1,0 +1,42 @@
+{
+  "groups": {
+    "main": 7,
+    "speed": 20,
+    "stress": 48,
+    "obstacles": 14,
+    "switch": 6,
+    "long": 3,
+    "mesh": 3,
+    "track": 3,
+    "faults": 10,
+    "pulses": 21,
+    "extended": 15
+  },
+  "paired_scenarios": 150,
+  "candidate_upright_scenarios": 150,
+  "identical_action_pairs": 12,
+  "curb_pairs": 17,
+  "cleared_by_both": [
+    "curb_020",
+    "curb_040",
+    "curb_060",
+    "exit_curb_020",
+    "exit_curb_040",
+    "exit_curb_060",
+    "lateral_curb_020",
+    "lateral_curb_040",
+    "lateral_curb_060"
+  ],
+  "stock_only": [],
+  "candidate_only": [],
+  "neither": [
+    "curb_080",
+    "curb_100",
+    "curb_120",
+    "exit_curb_080",
+    "crawl_curb_010",
+    "crawl_curb_020",
+    "crawl_curb_040",
+    "lateral_curb_080"
+  ]
+}

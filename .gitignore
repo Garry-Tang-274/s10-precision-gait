@@ -1,0 +1,14 @@
+/upstream/
+/tmp-build/
+/reproduced/
+/entry/results/
+/entry/build/
+.venv/
+__pycache__/
+*.pyc
+*.dll
+*.so
+*.dylib
+*.o
+.zig-cache/
+.ruff_cache/

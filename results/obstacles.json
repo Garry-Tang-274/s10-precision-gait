@@ -1,0 +1,706 @@
+{
+  "curb_000": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "curb_020": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.02,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "curb_040": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.04,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "curb_060": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.06,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "curb_080": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.08,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "curb_100": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.1,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "curb_120": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.12,
+      "step_x": 0.7,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        4.8,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "exit_curb_020": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.02,
+      "step_x": 0.9,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "exit_curb_040": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.04,
+      "step_x": 0.9,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "exit_curb_060": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.06,
+      "step_x": 0.9,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "exit_curb_080": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.08,
+      "step_x": 0.9,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        2,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        [
+          0.55,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "crawl_curb_010": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.01,
+      "step_x": 0.43,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        12,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "crawl_curb_020": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.02,
+      "step_x": 0.43,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        12,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  },
+  "crawl_curb_040": {
+    "world": {
+      "friction": 1.0,
+      "payload": 0.0,
+      "offset_y": 0.0,
+      "wheel_drag": 0.0,
+      "slope": 0.0,
+      "step": 0.04,
+      "step_x": 0.43,
+      "delay": 0,
+      "motor_scale": 1.0,
+      "gyro_noise": 0.0,
+      "gyro_offset": 0.0,
+      "gyro_seed": 1,
+      "yaw_sensor": "normal",
+      "start": "fold",
+      "track": false,
+      "ctrl_ms": 20,
+      "sensor": true
+    },
+    "profile": [
+      [
+        4,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        12,
+        [
+          0.05,
+          0,
+          0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "slip": false
+  }
+}
